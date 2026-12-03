@@ -1,0 +1,18 @@
+﻿categoria;producto;descripcion;tamaño;precio;foto
+Burgers;Clásica;Medallón smash, cheddar, cebolla y salsa de la casa.;Simple;9000;clasica.jpg
+Burgers;Clásica;;Doble;12000;
+Burgers;Clásica;;Triple;15000;
+Burgers;Cheese bacon;Medallón smash, doble cheddar y bacon crocante.;Simple;10500;cheese-bacon.jpg
+Burgers;Cheese bacon;;Doble;13500;
+Burgers;Cheese bacon;;Triple;16500;
+Burgers;Oklahoma;Medallón smash con cebolla planchada, cheddar y pepinos.;Simple;10000;oklahoma.jpg
+Burgers;Oklahoma;;Doble;13000;
+Burgers;Oklahoma;;Triple;16000;
+Burgers;Crispy;Medallón smash, cheddar, cebolla crispy y salsa barbacoa.;Simple;10500;crispy.jpg
+Burgers;Crispy;;Doble;13500;
+Burgers;Crispy;;Triple;16500;
+Papas;Papas fritas;Corte rústico con sal.;Chicas;4500;papas.jpg
+Papas;Papas fritas;;Grandes;6500;
+Papas;Papas cheddar y bacon;Papas grandes con cheddar fundido y bacon.;;8500;papas-cheddar.jpg
+Bebidas;Gaseosa 500 ml;;;2500;
+Bebidas;Agua 500 ml;;;2000;

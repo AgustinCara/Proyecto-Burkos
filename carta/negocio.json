@@ -1,0 +1,23 @@
+{
+  "nombre": "Burko's",
+  "frase": "Smash burgers de primera",
+  "whatsapp": "5491123006327",
+  "direccion": "Carlos Pellegrini 876, Burzaco",
+  "instagram": "burkos.arg",
+  "logo": "",
+  "horario": {
+    "lunes": "10:00-23:00",
+    "martes": "10:00-23:00",
+    "miercoles": "10:00-23:00",
+    "jueves": "10:00-23:00",
+    "viernes": "10:00-23:00",
+    "sabado": "17:00-23:00",
+    "domingo": "17:00-23:00"
+  },
+  "delivery": true,
+  "retiro_en_local": true,
+  "costo_envio": null,
+  "pedido_minimo": 0,
+  "pagos": { "efectivo": true, "transferencia": true, "mercadopago": true },
+  "alias_transferencia": ""
+}

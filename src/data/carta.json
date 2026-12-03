@@ -1,0 +1,618 @@
+{
+  "generated": "2026-12-03T17:10:28.917Z",
+  "settings": {
+    "id": 1,
+    "name": "Burko's",
+    "tagline": "Smash burgers de primera",
+    "whatsapp": "5491123006327",
+    "address": "Carlos Pellegrini 876, Burzaco",
+    "instagram": "burkos.arg",
+    "logo_url": null,
+    "timezone": "America/Argentina/Buenos_Aires",
+    "schedule": [
+      {
+        "open": true,
+        "from": "17:00",
+        "to": "23:00"
+      },
+      {
+        "open": true,
+        "from": "10:00",
+        "to": "23:00"
+      },
+      {
+        "open": true,
+        "from": "10:00",
+        "to": "23:00"
+      },
+      {
+        "open": true,
+        "from": "10:00",
+        "to": "23:00"
+      },
+      {
+        "open": true,
+        "from": "10:00",
+        "to": "23:00"
+      },
+      {
+        "open": true,
+        "from": "10:00",
+        "to": "23:00"
+      },
+      {
+        "open": true,
+        "from": "17:00",
+        "to": "23:00"
+      }
+    ],
+    "status_mode": "auto",
+    "closed_message": "",
+    "delivery_enabled": true,
+    "pickup_enabled": true,
+    "delivery_fee": null,
+    "min_order": 0,
+    "pay_cash": true,
+    "pay_transfer": true,
+    "pay_mercadopago": true,
+    "transfer_alias": ""
+  },
+  "categories": [
+    {
+      "id": "56d04f8e-c14b-48b3-8263-4378c184f0e0",
+      "name": "Burgers",
+      "description": "",
+      "position": 1,
+      "active": true,
+      "products": [
+        {
+          "id": "70a6a42a-2158-4261-a43d-2aac7e9a8f3e",
+          "category_id": "56d04f8e-c14b-48b3-8263-4378c184f0e0",
+          "name": "Clásica",
+          "description": "Medallón smash, cheddar, cebolla y salsa de la casa.",
+          "image_url": null,
+          "position": 1,
+          "active": true,
+          "available": true,
+          "product_variants": [
+            {
+              "id": "c8532365-aa0f-4dd3-9d8f-188ac42b17b2",
+              "product_id": "70a6a42a-2158-4261-a43d-2aac7e9a8f3e",
+              "name": "Simple",
+              "price": 9000,
+              "position": 1
+            },
+            {
+              "id": "9c1ba590-77a0-4c21-a28c-a88ff42519ac",
+              "product_id": "70a6a42a-2158-4261-a43d-2aac7e9a8f3e",
+              "name": "Doble",
+              "price": 12000,
+              "position": 2
+            },
+            {
+              "id": "4d51d5f9-de3b-4141-9473-6e01beb7fef7",
+              "product_id": "70a6a42a-2158-4261-a43d-2aac7e9a8f3e",
+              "name": "Triple",
+              "price": 15000,
+              "position": 3
+            }
+          ],
+          "option_groups": [
+            {
+              "id": "465981ba-7bb8-4d9c-b76d-addc57494dd9",
+              "product_id": "70a6a42a-2158-4261-a43d-2aac7e9a8f3e",
+              "name": "Extras",
+              "min_select": 0,
+              "max_select": 4,
+              "position": 1,
+              "options": [
+                {
+                  "id": "dcbed1c6-3e5e-4e25-8a7a-4ff95eedd73e",
+                  "group_id": "465981ba-7bb8-4d9c-b76d-addc57494dd9",
+                  "name": "Medallón extra",
+                  "price": 2500,
+                  "position": 1,
+                  "available": true
+                },
+                {
+                  "id": "2842aec2-e3ce-47b0-83fa-2ed82bc5ac20",
+                  "group_id": "465981ba-7bb8-4d9c-b76d-addc57494dd9",
+                  "name": "Cheddar extra",
+                  "price": 1000,
+                  "position": 2,
+                  "available": true
+                },
+                {
+                  "id": "45314420-471d-401c-a3d0-fbf6aa9501c8",
+                  "group_id": "465981ba-7bb8-4d9c-b76d-addc57494dd9",
+                  "name": "Bacon",
+                  "price": 1500,
+                  "position": 3,
+                  "available": true
+                },
+                {
+                  "id": "a0526a26-b215-42c9-bdf9-1a94f42b0916",
+                  "group_id": "465981ba-7bb8-4d9c-b76d-addc57494dd9",
+                  "name": "Huevo",
+                  "price": 1000,
+                  "position": 4,
+                  "available": true
+                }
+              ]
+            },
+            {
+              "id": "9146d4a9-2c5b-4568-abef-7914ba707bcf",
+              "product_id": "70a6a42a-2158-4261-a43d-2aac7e9a8f3e",
+              "name": "¿La hacés combo?",
+              "min_select": 0,
+              "max_select": 1,
+              "position": 2,
+              "options": [
+                {
+                  "id": "fa8c4c59-9a5e-4061-b949-e560e58bf005",
+                  "group_id": "9146d4a9-2c5b-4568-abef-7914ba707bcf",
+                  "name": "Con papas chicas y gaseosa",
+                  "price": 5500,
+                  "position": 1,
+                  "available": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "37f95ddf-6c74-42ce-9e6f-368b1f58c077",
+          "category_id": "56d04f8e-c14b-48b3-8263-4378c184f0e0",
+          "name": "Cheese bacon",
+          "description": "Medallón smash, doble cheddar y bacon crocante.",
+          "image_url": null,
+          "position": 2,
+          "active": true,
+          "available": true,
+          "product_variants": [
+            {
+              "id": "1af5cc70-09bb-4a00-b677-c7c65fcf1f56",
+              "product_id": "37f95ddf-6c74-42ce-9e6f-368b1f58c077",
+              "name": "Simple",
+              "price": 10500,
+              "position": 1
+            },
+            {
+              "id": "c7529da0-0b8f-45f3-9e4e-23b880b9e888",
+              "product_id": "37f95ddf-6c74-42ce-9e6f-368b1f58c077",
+              "name": "Doble",
+              "price": 13500,
+              "position": 2
+            },
+            {
+              "id": "94b25d61-d541-4d11-8f9f-f3a8dd561a0e",
+              "product_id": "37f95ddf-6c74-42ce-9e6f-368b1f58c077",
+              "name": "Triple",
+              "price": 16500,
+              "position": 3
+            }
+          ],
+          "option_groups": [
+            {
+              "id": "f0bb6bd8-bcec-474e-a054-d08985b6a3cb",
+              "product_id": "37f95ddf-6c74-42ce-9e6f-368b1f58c077",
+              "name": "Extras",
+              "min_select": 0,
+              "max_select": 4,
+              "position": 1,
+              "options": [
+                {
+                  "id": "d132b712-38d1-41fa-a5c5-e43c9b5b0223",
+                  "group_id": "f0bb6bd8-bcec-474e-a054-d08985b6a3cb",
+                  "name": "Medallón extra",
+                  "price": 2500,
+                  "position": 1,
+                  "available": true
+                },
+                {
+                  "id": "0906d3d0-f8bc-4e8d-afd7-ea6b47061fab",
+                  "group_id": "f0bb6bd8-bcec-474e-a054-d08985b6a3cb",
+                  "name": "Cheddar extra",
+                  "price": 1000,
+                  "position": 2,
+                  "available": true
+                },
+                {
+                  "id": "bc9135b7-8102-418d-8d97-06822d453e7a",
+                  "group_id": "f0bb6bd8-bcec-474e-a054-d08985b6a3cb",
+                  "name": "Bacon",
+                  "price": 1500,
+                  "position": 3,
+                  "available": true
+                },
+                {
+                  "id": "08852537-97ed-4a9f-8e64-a577035534f8",
+                  "group_id": "f0bb6bd8-bcec-474e-a054-d08985b6a3cb",
+                  "name": "Huevo",
+                  "price": 1000,
+                  "position": 4,
+                  "available": true
+                }
+              ]
+            },
+            {
+              "id": "575ca313-e407-4b5b-a224-253a6575b31c",
+              "product_id": "37f95ddf-6c74-42ce-9e6f-368b1f58c077",
+              "name": "¿La hacés combo?",
+              "min_select": 0,
+              "max_select": 1,
+              "position": 2,
+              "options": [
+                {
+                  "id": "483c3b7c-690a-4998-8c51-55b5a14c35bd",
+                  "group_id": "575ca313-e407-4b5b-a224-253a6575b31c",
+                  "name": "Con papas chicas y gaseosa",
+                  "price": 5500,
+                  "position": 1,
+                  "available": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "b7b902dd-b16e-4e22-b3d3-c37077ee94b7",
+          "category_id": "56d04f8e-c14b-48b3-8263-4378c184f0e0",
+          "name": "Oklahoma",
+          "description": "Medallón smash con cebolla planchada, cheddar y pepinos.",
+          "image_url": null,
+          "position": 3,
+          "active": true,
+          "available": true,
+          "product_variants": [
+            {
+              "id": "947cb987-2a70-43ba-b445-ee10fb221f15",
+              "product_id": "b7b902dd-b16e-4e22-b3d3-c37077ee94b7",
+              "name": "Simple",
+              "price": 10000,
+              "position": 1
+            },
+            {
+              "id": "67030f26-1e9e-46b4-9ae8-d670da0b7236",
+              "product_id": "b7b902dd-b16e-4e22-b3d3-c37077ee94b7",
+              "name": "Doble",
+              "price": 13000,
+              "position": 2
+            },
+            {
+              "id": "2a73742b-a93d-4e5e-bd78-f06d261fe7b6",
+              "product_id": "b7b902dd-b16e-4e22-b3d3-c37077ee94b7",
+              "name": "Triple",
+              "price": 16000,
+              "position": 3
+            }
+          ],
+          "option_groups": [
+            {
+              "id": "c8a7ea9c-3971-4aaa-b153-f0fbe731560b",
+              "product_id": "b7b902dd-b16e-4e22-b3d3-c37077ee94b7",
+              "name": "Extras",
+              "min_select": 0,
+              "max_select": 4,
+              "position": 1,
+              "options": [
+                {
+                  "id": "7c89d6b4-7889-4e5b-851d-7b5afab8223b",
+                  "group_id": "c8a7ea9c-3971-4aaa-b153-f0fbe731560b",
+                  "name": "Medallón extra",
+                  "price": 2500,
+                  "position": 1,
+                  "available": true
+                },
+                {
+                  "id": "a4834741-d919-46c8-a856-434bb659db31",
+                  "group_id": "c8a7ea9c-3971-4aaa-b153-f0fbe731560b",
+                  "name": "Cheddar extra",
+                  "price": 1000,
+                  "position": 2,
+                  "available": true
+                },
+                {
+                  "id": "f0f43337-9944-4257-a501-9fbed47501b1",
+                  "group_id": "c8a7ea9c-3971-4aaa-b153-f0fbe731560b",
+                  "name": "Bacon",
+                  "price": 1500,
+                  "position": 3,
+                  "available": true
+                },
+                {
+                  "id": "6dc0d979-ced3-4b8b-9c1e-d770397533f2",
+                  "group_id": "c8a7ea9c-3971-4aaa-b153-f0fbe731560b",
+                  "name": "Huevo",
+                  "price": 1000,
+                  "position": 4,
+                  "available": true
+                }
+              ]
+            },
+            {
+              "id": "a29c2f45-f4ac-4b21-ac2d-e80e48c0e181",
+              "product_id": "b7b902dd-b16e-4e22-b3d3-c37077ee94b7",
+              "name": "¿La hacés combo?",
+              "min_select": 0,
+              "max_select": 1,
+              "position": 2,
+              "options": [
+                {
+                  "id": "a1e33c8d-1049-4d6c-9777-3c96f007f006",
+                  "group_id": "a29c2f45-f4ac-4b21-ac2d-e80e48c0e181",
+                  "name": "Con papas chicas y gaseosa",
+                  "price": 5500,
+                  "position": 1,
+                  "available": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "137a39ba-6f4c-4641-aa2f-096edba06847",
+          "category_id": "56d04f8e-c14b-48b3-8263-4378c184f0e0",
+          "name": "Crispy",
+          "description": "Medallón smash, cheddar, cebolla crispy y salsa barbacoa.",
+          "image_url": null,
+          "position": 4,
+          "active": true,
+          "available": true,
+          "product_variants": [
+            {
+              "id": "ef2719e4-381c-4c5c-9c7a-bc2fd565cc3a",
+              "product_id": "137a39ba-6f4c-4641-aa2f-096edba06847",
+              "name": "Simple",
+              "price": 10500,
+              "position": 1
+            },
+            {
+              "id": "678c5ccd-c40a-4c9a-a76d-30e75379fffb",
+              "product_id": "137a39ba-6f4c-4641-aa2f-096edba06847",
+              "name": "Doble",
+              "price": 13500,
+              "position": 2
+            },
+            {
+              "id": "4dd03395-13b8-46e6-811d-5827e4ad5485",
+              "product_id": "137a39ba-6f4c-4641-aa2f-096edba06847",
+              "name": "Triple",
+              "price": 16500,
+              "position": 3
+            }
+          ],
+          "option_groups": [
+            {
+              "id": "7094c944-7c8d-472a-aa28-9167e68ade76",
+              "product_id": "137a39ba-6f4c-4641-aa2f-096edba06847",
+              "name": "Extras",
+              "min_select": 0,
+              "max_select": 4,
+              "position": 1,
+              "options": [
+                {
+                  "id": "99b3a7d9-dba7-4fce-a122-79121b9132cc",
+                  "group_id": "7094c944-7c8d-472a-aa28-9167e68ade76",
+                  "name": "Medallón extra",
+                  "price": 2500,
+                  "position": 1,
+                  "available": true
+                },
+                {
+                  "id": "9f2a7c2e-80db-47b1-880d-fc517bd8b44c",
+                  "group_id": "7094c944-7c8d-472a-aa28-9167e68ade76",
+                  "name": "Cheddar extra",
+                  "price": 1000,
+                  "position": 2,
+                  "available": true
+                },
+                {
+                  "id": "de214813-c936-47ec-a7ff-a80c24055f92",
+                  "group_id": "7094c944-7c8d-472a-aa28-9167e68ade76",
+                  "name": "Bacon",
+                  "price": 1500,
+                  "position": 3,
+                  "available": true
+                },
+                {
+                  "id": "d9362d2f-c291-4fda-93d9-b40b66c7f727",
+                  "group_id": "7094c944-7c8d-472a-aa28-9167e68ade76",
+                  "name": "Huevo",
+                  "price": 1000,
+                  "position": 4,
+                  "available": true
+                }
+              ]
+            },
+            {
+              "id": "4d46b629-3ada-4d7e-bd29-daf735c87854",
+              "product_id": "137a39ba-6f4c-4641-aa2f-096edba06847",
+              "name": "¿La hacés combo?",
+              "min_select": 0,
+              "max_select": 1,
+              "position": 2,
+              "options": [
+                {
+                  "id": "667eaa72-ae1a-4184-9ecd-87075430d92a",
+                  "group_id": "4d46b629-3ada-4d7e-bd29-daf735c87854",
+                  "name": "Con papas chicas y gaseosa",
+                  "price": 5500,
+                  "position": 1,
+                  "available": true
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0a47b394-cccc-492b-99a2-7063d6d0121a",
+      "name": "Papas",
+      "description": "",
+      "position": 2,
+      "active": true,
+      "products": [
+        {
+          "id": "4e7354fa-f9a8-4e64-b42d-80dcc66eb95a",
+          "category_id": "0a47b394-cccc-492b-99a2-7063d6d0121a",
+          "name": "Papas fritas",
+          "description": "Corte rústico con sal.",
+          "image_url": null,
+          "position": 1,
+          "active": true,
+          "available": true,
+          "product_variants": [
+            {
+              "id": "9b1e2b12-311a-4a71-b4b7-1355dab96ba6",
+              "product_id": "4e7354fa-f9a8-4e64-b42d-80dcc66eb95a",
+              "name": "Chicas",
+              "price": 4500,
+              "position": 1
+            },
+            {
+              "id": "feb68dc7-bc52-4cdc-826c-60bf96f5323c",
+              "product_id": "4e7354fa-f9a8-4e64-b42d-80dcc66eb95a",
+              "name": "Grandes",
+              "price": 6500,
+              "position": 2
+            }
+          ],
+          "option_groups": []
+        },
+        {
+          "id": "1048b1fd-c8f0-4401-8825-0f5e901c492e",
+          "category_id": "0a47b394-cccc-492b-99a2-7063d6d0121a",
+          "name": "Papas cheddar y bacon",
+          "description": "Papas grandes con cheddar fundido y bacon.",
+          "image_url": null,
+          "position": 2,
+          "active": true,
+          "available": true,
+          "product_variants": [
+            {
+              "id": "5ca15e52-4172-4b9e-a28c-8d461baacf3a",
+              "product_id": "1048b1fd-c8f0-4401-8825-0f5e901c492e",
+              "name": "",
+              "price": 8500,
+              "position": 1
+            }
+          ],
+          "option_groups": []
+        }
+      ]
+    },
+    {
+      "id": "0da01a83-ac69-4956-aa52-46cc8101f55e",
+      "name": "Bebidas",
+      "description": "",
+      "position": 3,
+      "active": true,
+      "products": [
+        {
+          "id": "d58dcba9-4cbf-4d25-beb1-954a383764a0",
+          "category_id": "0da01a83-ac69-4956-aa52-46cc8101f55e",
+          "name": "Gaseosa 500 ml",
+          "description": "",
+          "image_url": null,
+          "position": 1,
+          "active": true,
+          "available": true,
+          "product_variants": [
+            {
+              "id": "28b3388a-8489-4938-a5d8-b9d6f758d674",
+              "product_id": "d58dcba9-4cbf-4d25-beb1-954a383764a0",
+              "name": "",
+              "price": 2500,
+              "position": 1
+            }
+          ],
+          "option_groups": [
+            {
+              "id": "c906664a-6d56-4b17-84c0-7752a3e282b8",
+              "product_id": "d58dcba9-4cbf-4d25-beb1-954a383764a0",
+              "name": "Gusto",
+              "min_select": 1,
+              "max_select": 1,
+              "position": 1,
+              "options": [
+                {
+                  "id": "5431194e-e905-406f-87fd-568274fcddea",
+                  "group_id": "c906664a-6d56-4b17-84c0-7752a3e282b8",
+                  "name": "Cola",
+                  "price": 0,
+                  "position": 1,
+                  "available": true
+                },
+                {
+                  "id": "4f0f8ba2-2507-4b28-a6af-2f762ae06f58",
+                  "group_id": "c906664a-6d56-4b17-84c0-7752a3e282b8",
+                  "name": "Lima-limón",
+                  "price": 0,
+                  "position": 2,
+                  "available": true
+                },
+                {
+                  "id": "83b3456f-b797-4697-a473-aa6a6cf14dfe",
+                  "group_id": "c906664a-6d56-4b17-84c0-7752a3e282b8",
+                  "name": "Naranja",
+                  "price": 0,
+                  "position": 3,
+                  "available": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "25dd9a86-9497-440a-812f-867728c36586",
+          "category_id": "0da01a83-ac69-4956-aa52-46cc8101f55e",
+          "name": "Agua 500 ml",
+          "description": "",
+          "image_url": null,
+          "position": 2,
+          "active": true,
+          "available": true,
+          "product_variants": [
+            {
+              "id": "772570d8-90e5-4ef9-b3d1-ce41b501fae4",
+              "product_id": "25dd9a86-9497-440a-812f-867728c36586",
+              "name": "",
+              "price": 2000,
+              "position": 1
+            }
+          ],
+          "option_groups": [
+            {
+              "id": "2f76aab9-a5b7-4f98-ba64-92ca8baed1f6",
+              "product_id": "25dd9a86-9497-440a-812f-867728c36586",
+              "name": "Tipo",
+              "min_select": 1,
+              "max_select": 1,
+              "position": 1,
+              "options": [
+                {
+                  "id": "930c7611-45cb-4f8f-9752-d55f1976ab0a",
+                  "group_id": "2f76aab9-a5b7-4f98-ba64-92ca8baed1f6",
+                  "name": "Sin gas",
+                  "price": 0,
+                  "position": 1,
+                  "available": true
+                },
+                {
+                  "id": "d5ef2110-207a-4c60-b000-7ee65aff5c1d",
+                  "group_id": "2f76aab9-a5b7-4f98-ba64-92ca8baed1f6",
+                  "name": "Con gas",
+                  "price": 0,
+                  "position": 2,
+                  "available": true
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,211 @@
+@import "tailwindcss";
+
+/* Colores de la marca Burko's: rojo de los posteos, bordó del logo y crema de fondo */
+:root {
+  --bg: #f4ebdc;          /* crema */
+  --surface: #fffaf2;
+  --ink: #3b1512;         /* bordó oscuro, para texto */
+  --muted: #7b5b51;
+  --line: #e4d3bd;
+  --brand: #c8161d;       /* rojo */
+  --brand-ink: #ffffff;
+  --accent: #f6e8cf;      /* crema sobre rojo */
+  --accent-ink: #4a1712;  /* bordó */
+  --wa: #1e8a4b;          /* verde WhatsApp */
+  --danger: #b3261e;
+  --checker-a: #c8161d;
+  --checker-b: #ffffff;
+  --photo-bg: #efe0c8;
+  --photo-ink: #c9ad8c;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #1d0d0b;
+    --surface: #2a1411;
+    --ink: #f6e8cf;
+    --muted: #c0a596;
+    --line: #47241f;
+    --brand: #c8161d;
+    --brand-ink: #ffffff;
+    --accent: #f6e8cf;
+    --accent-ink: #4a1712;
+    --wa: #24a35a;
+    --danger: #ff7a6e;
+    --checker-b: #f6e8cf;
+    --photo-bg: #331814;
+    --photo-ink: #6e4035;
+    color-scheme: dark;
+  }
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-brand: var(--brand);
+  --color-brand-ink: var(--brand-ink);
+  --color-accent: var(--accent);
+  --color-accent-ink: var(--accent-ink);
+  --color-wa: var(--wa);
+  --color-danger: var(--danger);
+  --font-display: "Anton", "Oswald", Impact, "Arial Narrow", sans-serif;
+  --font-script: "Yellowtail", "Brush Script MT", cursive;
+  --font-sans: "Barlow", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.45;
+}
+
+:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+
+@layer components {
+  .wrap {
+    width: 100%;
+    max-width: 1120px;
+    margin-inline: auto;
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+  }
+  /* Borde cuadriculado como el de los posteos */
+  .checker {
+    height: 12px;
+    background: repeating-conic-gradient(var(--checker-a) 0 25%, var(--checker-b) 0 50%) 0 0 / 12px 12px;
+  }
+  .font-display {
+    text-transform: uppercase;
+    letter-spacing: 0.02em;
+    font-weight: 400;
+  }
+  .field {
+    width: 100%;
+    background: var(--bg);
+    border: 1.5px solid var(--line);
+    border-radius: 8px;
+    padding: 9px 11px;
+    color: var(--ink);
+  }
+  .field:focus {
+    border-color: var(--ink);
+    outline: none;
+  }
+  .label {
+    display: block;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--muted);
+    margin-bottom: 4px;
+  }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    border-radius: 999px;
+    font-weight: 600;
+    padding: 8px 16px;
+    cursor: pointer;
+    border: 1.5px solid transparent;
+    transition: background 0.15s, color 0.15s, border-color 0.15s;
+  }
+  .btn:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+  }
+  .btn-dark {
+    background: var(--ink);
+    color: var(--bg);
+  }
+  .btn-dark:hover:not(:disabled) {
+    background: var(--brand);
+    color: var(--brand-ink);
+  }
+  .btn-brand {
+    background: var(--brand);
+    color: var(--brand-ink);
+  }
+  .btn-outline {
+    border-color: var(--line);
+    background: transparent;
+    color: var(--ink);
+  }
+  .btn-outline:hover:not(:disabled) {
+    border-color: var(--ink);
+  }
+  .btn-danger {
+    background: var(--danger);
+    color: #fff;
+  }
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .seg {
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: 1fr;
+    gap: 6px;
+  }
+  .seg button {
+    padding: 8px 6px;
+    border: 1.5px solid var(--line);
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 14px;
+    cursor: pointer;
+    background: transparent;
+    color: var(--ink);
+  }
+  .seg button[aria-pressed="true"] {
+    border-color: var(--ink);
+    background: var(--ink);
+    color: var(--bg);
+  }
+  .stepper {
+    display: inline-flex;
+    align-items: center;
+    border: 1.5px solid var(--ink);
+    border-radius: 999px;
+    overflow: hidden;
+  }
+  .stepper button {
+    width: 32px;
+    height: 32px;
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 1;
+    cursor: pointer;
+  }
+  .stepper button:hover {
+    background: var(--line);
+  }
+  .stepper span {
+    min-width: 24px;
+    text-align: center;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important;
+  }
+}

@@ -1,0 +1,11 @@
+﻿aplica_a;grupo;minimo;maximo;opcion;precio
+categoria:Burgers;Extras;0;4;Medallón extra;2500
+categoria:Burgers;Extras;0;4;Cheddar extra;1000
+categoria:Burgers;Extras;0;4;Bacon;1500
+categoria:Burgers;Extras;0;4;Huevo;1000
+categoria:Burgers;¿La hacés combo?;0;1;Con papas chicas y gaseosa;5500
+Gaseosa 500 ml;Gusto;1;1;Cola;0
+Gaseosa 500 ml;Gusto;1;1;Lima-limón;0
+Gaseosa 500 ml;Gusto;1;1;Naranja;0
+Agua 500 ml;Tipo;1;1;Sin gas;0
+Agua 500 ml;Tipo;1;1;Con gas;0
